@@ -88,4 +88,6 @@ If you find Real2Sim-Anything useful in your research, please cite [e2RUA](https
 }
 ```
 
+Related reference: Wei et al., [RoboQuiz 1.0: Towards General Physical Agents](https://roboquiz.github.io/), RoboQuiz Team, 2026.
+
 Project code is licensed under [Apache 2.0](LICENSE). Robot assets and [SpatialRT](docs/spatialrt/LICENSE) retain their upstream licenses.
